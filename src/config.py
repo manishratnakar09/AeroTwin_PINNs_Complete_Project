@@ -1,0 +1,6 @@
+X_MIN, X_MAX = 0.0, 2.2
+Y_MIN, Y_MAX = 0.0, 0.41
+CYL_X, CYL_Y, CYL_R = 0.2, 0.205, 0.05
+REYNOLDS = 100.0
+LAYERS = [2, 64, 64, 64, 64, 3]
+SEED = 42
